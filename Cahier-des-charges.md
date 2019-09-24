@@ -9,14 +9,24 @@ Les entreprises et client disposerait d'une application Android, elle permettrai
 ## Détails des tâches
 
 ### Web
+#### Objectifs principaux
+- Système de compte pour les utilisateurs
+    - Inscription
+    - Connexion
+    - Visualisation de ses cartes de fidélité
 
-- Api de connexion et de données clients
-- Système de payement pour les comptes entreprises
-- Interface des gestion pour les entreprises
+- Système de compte pour les entreprises
+    - Inscription
+    - Connexion
+
+- Interface de gestion pour les entreprises
     - Liste de clients
     - Envoi de mail
-- Gestion de son compte client
-- Interface d'administration
+
+#### Objectifs secondaires
+- Système de payement pour les comptes entreprises
+- Ajout de l'autentification/connexion avec Twitter, FaceBook et Google
+   - Utilisation de OAuth 2.0
 
 ### Android
 
