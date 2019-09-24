@@ -1,1 +1,3 @@
- - [Cahier des charges](cahier-des-charges)
+- [Cahier des charges](cahier-des-charges)
+- [Planning](planning)
+- [Maquettes](maquettes)
