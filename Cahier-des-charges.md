@@ -27,6 +27,8 @@ Les entreprises et client disposerait d'une application Android, elle permettrai
 - Système de payement pour les comptes entreprises
 - Ajout de l'autentification/connexion avec Twitter, FaceBook et Google
    - Utilisation de OAuth 2.0
+- Ajout d'une photo de profil pour l'entreprise
+- Ajout s'une photo de profil pour l'utilisateur
 - Visualisation des entreprises sur une carte Google Maps
 - Visualisation des dernières entreprises inscrite sur le site
 - Visualisation des entreprises avec le plus de scan de carte de fidelité
