@@ -16,7 +16,7 @@ Les entreprises et client disposerait d'une application Android, elle permettrai
     - Visualisation de ses cartes de fidélité
 
 - Système de compte pour les entreprises
-    - Inscription
+    - Inscription (préciser la localisation)
     - Connexion
 
 - Interface de gestion pour les entreprises
@@ -27,6 +27,9 @@ Les entreprises et client disposerait d'une application Android, elle permettrai
 - Système de payement pour les comptes entreprises
 - Ajout de l'autentification/connexion avec Twitter, FaceBook et Google
    - Utilisation de OAuth 2.0
+- Visualisation des entreprises sur une carte Google Maps
+- Visualisation des dernières entreprises inscrite sur le site
+- Visualisation des entreprises avec le plus de scan de carte de fidelité
 
 ### Android
 
