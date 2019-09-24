@@ -20,5 +20,5 @@
 ## Console de managment de l'entreprise
 ![image](https://user-images.githubusercontent.com/15814181/65539382-9b9d7c80-df09-11e9-8d9c-bb16a88596b3.png)
 
-## page nos partenaires
+## Page nos partenaires
 ![image](https://user-images.githubusercontent.com/15814181/65539415-ae17b600-df09-11e9-9f8c-736ed2a33a15.png)
