@@ -1,14 +1,14 @@
-# API endpoint documentation
-## Get access token
-Get the access token for a user.
+# Documentation des endpoints de l'API
+## Token d'accès
+Obtention du token d'accès au format json
 * **URL :** https://fidarc.srvz-webapp.he-arc.ch/oauth/token
-* **URL params :** None
+* **URL params :** Aucun
 * **Data params :** 
-  * grant_type=[string] : type of connection
-  * client_id=[integer] : id of the connection client service
-  * client_secret=[string] : password of client connection service
-  * username=[string] : username of the user
-  * password=[string] : password of the user
+  * grant_type=[string] : type de connexion
+  * client_id=[integer] : id de connexion du service client
+  * client_secret=[string] : mot de passe du service client
+  * username=[string] : nom d'utilisateur
+  * password=[string] : mot de passe de l'utilisateur
 * **Success response :** 
   * Code : 200
   * Content : 
@@ -20,10 +20,16 @@ Get the access token for a user.
     "refresh_token": "aaaBBB"
 }
 ```
-## Get companies informations
-Return all companies informations in json format.
+* **Response params : **
+  * token_type=[string] : type du token
+  * expires_in=[timestamp] : date d'expiration du token
+  * access_token=[string] : token d'accès client
+  * refresh_token=[string] : token de rafraichissement client
+
+## Informations entreprises
+Obtentions de toutes les informations entreprises au format json
 * **URL :** https://fidarc.srvz-webapp.he-arc.ch/api/companies
-* **Method :** ``GET``
+* **Method :** ``POST``
 * **URL params :** None
 * **Data params :** None
 * **Success response : **
@@ -46,11 +52,15 @@ Return all companies informations in json format.
         }]
 }
 ```
+* **Response params : **
+  * data=[array] : tableau contenant les données des entrepises
+  * company_name=[string] : nom de l'entreprise
+  * company_description=[string] : description de l'entreprise
+  * latitude=[double] : latitude de l'entreprise
+  * longitude=[double] : longitude de l'entreprise
 
-* Error response : None
-
-## Get user fidelity cards
-Get fidelity cards for a logged user.
+## Cartes de fidélités d'un utilisateur
+Obetention des cartes de fidelités pour un utilisateur connectés
 * **URL :** https://fidarc.srvz-webapp.he-arc.ch/api/fidelityCards
 * **Method :** ``GET``
 * **URL params :** None
@@ -59,3 +69,28 @@ Get fidelity cards for a logged user.
 * **Success response :**
   * Code : 200
   * Content : 
+```json
+{
+    "data": [
+        {
+            "company_name": "Bosco, Herzog and Lowe",
+            "message_to_user": "This is a great company ! ",
+            "total_number_of_points" : 3,
+            "current_number_of_points" : 0,
+            "card_color_id" : 6
+        },
+        {
+            "company_name": "Bogan, Schiller and Miller",
+            "message_to_user": "Thanks you for your fidelity !",
+            "total_number_of_points" : 5,
+            "current_number_of_points" : 2,
+            "card_color_id" : 4
+        }]
+}
+```
+* **Response params : **
+  * data=[array] : tableau qui contient les données des entreprises
+  * company_name=[string] : nom de l'entreprise
+  * total_number_of_points=[integer] : nombre total de points de la carte de fidélité
+  * current_number_of_points=[integer] : nombre de point actuel sur la carte de fidelité
+  * card_color_id=[integer] : id de la couleur de la carte [1 -> red, 2 -> blue, 3-> green, 4 -> yellow, 5 -> black, 6 -> white]
