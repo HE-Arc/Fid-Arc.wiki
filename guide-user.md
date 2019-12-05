@@ -18,6 +18,10 @@ C'est la page d'accueil de notre site. On peut y retrouver des images, des infor
 
 Cette page possède une map qui recense l'ensemble des entreprises partenaires. On peut donc se balader sur la map afin de trouver un restaurant, ou autre prestataire qui accepte les cartes fidelités FidArc.
 
+En dessous, vous trouverez une liste des trois dernières entreprises à avoir rejoint le site FidArc.
+
+**Au niveau de la page profile, veuillez consulter ci-dessous le chapitre concernant votre type de compte.**
+
 ## Profile côté client :
 
 
