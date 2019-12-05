@@ -2,3 +2,4 @@
 - [Planning](planning)
 - [Maquettes](maquettes)
 - [Guide utilisateur](guide-user)
+- [Documentation endpoints API](API-endpoint-documentation)
