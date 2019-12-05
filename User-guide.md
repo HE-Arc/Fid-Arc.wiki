@@ -24,6 +24,9 @@ En dessous, vous trouverez une liste des trois dernières entreprises à avoir r
 
 ## Profile côté client :
 
+Si vous êtes connecté avec un compte client, vous trouverez sur votre gauche un panel récapitulant vos différentes informations personnelles tel que votre nom, prénom ou votre adresse email. 
 
+Sur la droite, une liste de vos cartes fidélités en cours. Celles-ci contiennent le nom de l'entreprise, une description de celle-ci ainsi que votre nombre actuel de points sur le total attendu par l'entreprise avant de recevoir votre cadeau.
 
 ## Profile côté entreprise :
+
