@@ -30,8 +30,8 @@ Obtention du token d'accès au format json
 Obtentions de toutes les informations entreprises au format json
 * **URL :** https://fidarc.srvz-webapp.he-arc.ch/api/companies
 * **Method :** ``POST``
-* **URL params :** None
-* **Data params :** None
+* **URL params :** Aucun
+* **Data params :** Aucun
 * **Success response : **
   * Code: 200
   * Content: 
@@ -63,7 +63,7 @@ Obtentions de toutes les informations entreprises au format json
 Obetention des cartes de fidelités pour un utilisateur connectés
 * **URL :** https://fidarc.srvz-webapp.he-arc.ch/api/fidelityCards
 * **Method :** ``GET``
-* **URL params :** None
+* **URL params :** Aucun
 * **Data params :** 
   * token=[string] 
 * **Success response :**
@@ -99,7 +99,7 @@ Obetention des cartes de fidelités pour un utilisateur connectés
 Obtention des informations d'un utilisateur.
 * **URL :** https://fidarc.srvz-webapp.he-arc.ch/api/user
 * **Method :** ``GET``
-* **URL params :** None
+* **URL params :** Aucun
 * **Data params :** 
   * token=[string] : token de d'autentification
 * **Success response :**
