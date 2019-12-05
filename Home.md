@@ -1,3 +1,4 @@
 - [Cahier des charges](cahier-des-charges)
 - [Planning](planning)
 - [Maquettes](maquettes)
+- [Guide utilisateur](guide-user)
