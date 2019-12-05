@@ -92,5 +92,33 @@ Obetention des cartes de fidelités pour un utilisateur connectés
   * data=[array] : tableau qui contient les données des entreprises
   * company_name=[string] : nom de l'entreprise
   * total_number_of_points=[integer] : nombre total de points de la carte de fidélité
-  * current_number_of_points=[integer] : nombre de point actuel sur la carte de fidelité
+  * current_number_of_points=[integer] : nombre de point actuel sur la carte de fidélité
   * card_color_id=[integer] : id de la couleur de la carte [1 -> red, 2 -> blue, 3-> green, 4 -> yellow, 5 -> black, 6 -> white]
+
+## Information d'un utilisateur
+Obtention des informations d'un utilisateur.
+* **URL :** https://fidarc.srvz-webapp.he-arc.ch/api/user
+* **Method :** ``GET``
+* **URL params :** None
+* **Data params :** 
+  * token=[string] : token de d'autentification
+* **Success response :**
+  * Code : 200
+  * Content : 
+```json
+{
+  "id": 2,
+  "name": "John",
+  "lastname": "Rambo",
+  "email": "john@rambo.com",
+  "roles_names": "client"
+}
+```
+* **Response params**
+  * id=[integer] : identifiant de l'utilisateur
+  * name=[string] : prenom de l'utilisateur
+  * lastname=[string] : nom de l'utilisateur
+  * email=[string] : email de l'utilisateur
+  * roles_names=[string] : role de l'utilisateur [company -> pour une entreprise, client -> pour un client]
+## Ajout de points de fidélités
+Permet de créer une carte de fidélité entre une entreprise et un client. Si le le lien existe déjà ajoute un point de fidélité. 
