@@ -30,3 +30,4 @@ Sur la droite, une liste de vos cartes fidélités en cours. Celles-ci contienne
 
 ## Profile côté entreprise :
 
+Sur la page profile de l'entreprise, vous avez accès à trois panels. le premier en haut à gauche contient les informations importantes du compte 
