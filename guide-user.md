@@ -4,6 +4,22 @@ Pour commencer, il faut vous créer un compte. Pour créer un compte utilisateur
 
 Pour créer un compte entreprise, cliquez cette fois-ci sur le lien "Create company account". Une fois sur la page, vous aurez à remplir un formulaire sur 3 étapes afin de configurer correctement votre compte.
 
-Selon le type de compte que vous aurez créé, les vues seront différentes. Pour rechercher une aide particulière, rendez-vous dans les chapitres "Site web côté client" ou "Site web côté entreprise". 
+Selon le type de compte que vous aurez créé, les vues seront différentes. Pour rechercher une aide particulière concernant le profile, rendez-vous dans les chapitres "Profile côté client" ou "Profile côté entreprise". 
 
-## Site web côté client :
+**Une fois connecté, ...**
+
+Au niveau du menu, en haut à droite sous le nom de la personne connectée, vous pouvez cliquer dessus. Un menu déroulant s'ouvre, et vous pouvez alors vous rendre sur votre profile ou vous déconnectez.
+
+## Page "Home"
+
+C'est la page d'accueil de notre site. On peut y retrouver des images, des informations et autres...
+
+## Page "Our partners"
+
+Cette page possède une map qui recense l'ensemble des entreprises partenaires. On peut donc se balader sur la map afin de trouver un restaurant, ou autre prestataire qui accepte les cartes fidelités FidArc.
+
+## Profile côté client :
+
+
+
+## Profile côté entreprise :
