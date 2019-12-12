@@ -30,4 +30,10 @@ Sur la droite, une liste de vos cartes fidélités en cours. Celles-ci contienne
 
 ## Profile côté entreprise :
 
-Sur la page profile de l'entreprise, vous avez accès à trois panels. le premier en haut à gauche contient les informations importantes du compte 
+Sur la page profile de l'entreprise, vous avez accès à trois panels. le premier en haut à gauche contient les informations importantes du compte comme son nom, sa description ou encore son email. 
+
+Le panel de droit permet de pouvoir rédiger un email et de l'envoyer à l'ensemble des clients de l'enteprise (Les personnes possédant une carte de fidelité).
+
+Le troisième et dernier panel contient les informations relatives à la carte de fidélité. Sont présents, le nombre de points à atteindre pour obtenir un "cadeau", la couleur de la carte et le message affiché à l'utilisateur. 
+
+
