@@ -5,6 +5,9 @@
 - [Documentation endpoints API](API-endpoint-documentation)
 
 ***
+
+# Documentation génération de doc
+
 **Attention** : tous les commentaires doivent respecter le format [DocBlock ](https://docs.phpdoc.org/glossary.html#term-docblock)
 
 - **Auto doc des routes et de l'api** : sous FidArc/public/docs (générée avec le package laravel-apidoc-generator)
