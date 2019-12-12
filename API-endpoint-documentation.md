@@ -97,7 +97,7 @@ Obetention des cartes de fidelités pour un utilisateur connectés
   * card_color_id=[integer] : id de la couleur de la carte [1 -> red, 2 -> blue, 3-> green, 4 -> yellow, 5 -> black, 6 -> white]
 
 ## Information d'un utilisateur
-Obtention des informations d'un utilisateur.
+Obtention des informations d'un utilisateur ou d'une entreprise. 
 * **URL :** https://fidarc.srvz-webapp.he-arc.ch/api/user
 * **Method :** ``GET``
 * **URL params :** Aucun
@@ -112,7 +112,13 @@ Obtention des informations d'un utilisateur.
   "name": "John",
   "lastname": "Rambo",
   "email": "john@rambo.com",
-  "roles_names": "client"
+  "email_verified_at" : 2019-12-12 11:29:29
+  "created_at" : 2019-12-12 11:29:29,
+  "updated_at" : 2019-12-12 11:29:29,
+  "roles_names": [
+     "client"
+  ],
+  "company":null
 }
 ```
 * **Response params :**
@@ -120,7 +126,12 @@ Obtention des informations d'un utilisateur.
   * name=[string] : prenom de l'utilisateur
   * lastname=[string] : nom de l'utilisateur
   * email=[string] : email de l'utilisateur
-  * roles_names=[string] : role de l'utilisateur [company -> pour une entreprise, client -> pour un client]
+  * email_verified_at=[datetime] : date de verification de l'email
+  * created_at=[datetime] : date de création de l'utilisateur
+  * updated_at=[datetime] : date de modification de l'utilisateur
+  * roles_names=[string] : tableau de rôles de l'utilisateur [company -> pour une entreprise, client -> pour un client]
+  * company=[object] : Information de l'entreprise si le client est une entreprise, si le client est un utilisateur retourne ``null``.
+
 ## Ajout de points de fidélités
 Permet de créer une carte de fidélité entre une entreprise et un client. Si le le lien entre l'entreprise existe déjà, ajoute un point de fidélité de à l'utilisateur. Si l'utilisateur à atteint le nombre de point maximum, son nombre de point est mis à 0 et un flag ``has_reward`` passe à true dans la base de données. Tant que ce flag est à true l'utilisateur ne peut plus incrémenter ces points sur sa carte de fidelité. L'entreprise peut passer le flag a false à l'aide de la méthode API ``userGotHisReward``. Cette méthode ne peut être que par une entreprise connectée.
 * **URL :** https://fidarc.srvz-webapp.he-arc.ch/api/addFidelityPoint
