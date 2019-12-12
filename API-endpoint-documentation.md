@@ -2,6 +2,7 @@
 ## Token d'accès
 Obtention du token d'accès au format json
 * **URL :** https://fidarc.srvz-webapp.he-arc.ch/oauth/token
+* **Method :** ``POST``
 * **URL params :** Aucun
 * **Data params :** 
   * grant_type=[string] : type de connexion
@@ -16,11 +17,11 @@ Obtention du token d'accès au format json
 {
     "token_type": "Bearer",
     "expires_in": 31622400,
-    "access_token":AAAbbb",
+    "access_token":"AAAbbb",
     "refresh_token": "aaaBBB"
 }
 ```
-* **Response params : **
+* **Response params :**
   * token_type=[string] : type du token
   * expires_in=[timestamp] : date d'expiration du token
   * access_token=[string] : token d'accès client
@@ -32,7 +33,7 @@ Obtentions de toutes les informations entreprises au format json
 * **Method :** ``POST``
 * **URL params :** Aucun
 * **Data params :** Aucun
-* **Success response : **
+* **Success response :**
   * Code: 200
   * Content: 
 ```json
@@ -52,7 +53,7 @@ Obtentions de toutes les informations entreprises au format json
         }]
 }
 ```
-* **Response params : **
+* **Response params :**
   * data=[array] : tableau contenant les données des entrepises
   * company_name=[string] : nom de l'entreprise
   * company_description=[string] : description de l'entreprise
@@ -88,7 +89,7 @@ Obetention des cartes de fidelités pour un utilisateur connectés
         }]
 }
 ```
-* **Response params : **
+* **Response params :**
   * data=[array] : tableau qui contient les données des entreprises
   * company_name=[string] : nom de l'entreprise
   * total_number_of_points=[integer] : nombre total de points de la carte de fidélité
@@ -114,11 +115,79 @@ Obtention des informations d'un utilisateur.
   "roles_names": "client"
 }
 ```
-* **Response params**
+* **Response params :**
   * id=[integer] : identifiant de l'utilisateur
   * name=[string] : prenom de l'utilisateur
   * lastname=[string] : nom de l'utilisateur
   * email=[string] : email de l'utilisateur
   * roles_names=[string] : role de l'utilisateur [company -> pour une entreprise, client -> pour un client]
 ## Ajout de points de fidélités
-Permet de créer une carte de fidélité entre une entreprise et un client. Si le le lien existe déjà ajoute un point de fidélité. 
+Permet de créer une carte de fidélité entre une entreprise et un client. Si le le lien entre l'entreprise existe déjà, ajoute un point de fidélité de à l'utilisateur. Si l'utilisateur à atteint le nombre de point maximum, son nombre de point est mis à 0 et un flag ``has_reward`` passe à true dans la base de données. Tant que ce flag est à true l'utilisateur ne peut plus incrémenter ces points sur sa carte de fidelité. L'entreprise peut passer le flag a false à l'aide de la méthode API ``userGotHisReward``. Cette méthode ne peut être que par une entreprise connectée.
+* **URL :** https://fidarc.srvz-webapp.he-arc.ch/api/addFidelityPoint
+* **Method :** ``POST``
+* **URL params :**  Aucun
+* **Data params :**
+   * token=[string] : token d'autentification
+   * scanned_user_id=[integer] : id de l'utilisateur scanné.
+* **Success response :**
+   * Code : 201
+   * Information : Ce message survient lorsque l’entreprise scanne pour la première fois un client.
+   * Content : 
+```json
+{
+   "status":"The relation between user and company is created.",
+   "number_of_points":1
+}
+```
+
+  * Code : 202
+  * Information : Ce message survient lorsque l'entreprise ajoute un point de fidelité en plus a l'utilisateur
+  * Content : 
+```json
+{
+   "status":"Number of point is updated.",
+   "number_of_points":4
+}
+```
+
+  * Code : 202
+  * Information : Ce message survient quand l'utilisateur à atteint le nombre maximum de point.
+  * Content : 
+```json
+{
+   "status":"The user can reclaim his reward.",
+   "number_of_points":0
+}
+```
+
+* **Error response:**
+  * Code: 401
+  * Information : Message d'erreur lorsqu'un utilisateur est connecté. Il faut une entreprise connecté !
+  * Content : 
+```json
+{ 
+   "status":"The user must to be a company."
+}
+```
+
+   * Code: 401 
+   * Content : 
+```json
+{
+   "status":"Please send the correct parameter."
+}
+```
+  
+   * Code : 409
+   * Information : Message d'erreur quand une entreprise veut ajouter un point à un utilisateur, mais que l'utilisateur est en attente de son cadeau.
+   * Content : 
+```json
+{
+  "status":"Impossible to increment user point. The company must notify user claim is reward.", 
+  "number_of_points":0
+}
+```
+
+* **Response params :**
+   * status=[string] : message d'information ou d'erreur sur la requete
+   * number_of_points=[integer] | optional : nombre de point de fidelité actuel de l'utilisateur.
