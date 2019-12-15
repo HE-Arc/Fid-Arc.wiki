@@ -1,6 +1,14 @@
 # Guide utilisateur site web FidArc
+Deux comptes sont à disposition pour effectuer des tests sur le site web.
+Un compte utilisateur avec les informations suivantes :
+  * **Email :** client@test.com
+  * **Password :** password
 
-Pour commencer, il faut vous créer un compte. Pour créer un compte utilisateur, cliquez sur le lien "Register" et suivez les indications. 
+Un compte entreprise avec les informations suivantes : 
+  * **Email :** entreprise@test.com
+  * **Password :** password
+
+Si vous desirez vous créer votre propre compte, cliquez sur le lien "Register" et suivez les indications. 
 
 Pour créer un compte entreprise, cliquez cette fois-ci sur le lien "Create company account". Une fois sur la page, vous aurez à remplir un formulaire sur 3 étapes afin de configurer correctement votre compte.
 
