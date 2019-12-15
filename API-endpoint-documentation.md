@@ -200,7 +200,7 @@ Permet de créer une carte de fidélité entre une entreprise et un client. Si l
 ```
 
 * **Response params :**
-   * status=[string] : message d'information ou d'erreur sur la requete
+   * status=[string] : message d'information ou d'erreur sur la requete.
    * number_of_points=[integer] : nombre de point de fidelité actuel de l'utilisateur. ``-1`` indique qu'il y a eu une erreur avec la requete. 
 
 ## Reception du cadeau par l'utilisateur
@@ -247,3 +247,6 @@ Permet à une entreprise autentifié d'indiquer qu'un utilisateur à bien reçu 
    "status":"Please send the correct parameter."
 } 
 ```
+
+* **Response params :**
+  * status=[string] : message d'information ou d'erreur sur la requete.
