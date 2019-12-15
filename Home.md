@@ -1,5 +1,4 @@
 - [Cahier des charges](cahier-des-charges)
-- [Planning](planning)
 - [Maquettes](maquettes)
 - [Guide utilisateur](user-guide)
 - [Documentation endpoints API](API-endpoint-documentation)
