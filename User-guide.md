@@ -5,7 +5,7 @@ Un compte utilisateur avec les informations suivantes :
   * **Password :** password
 
 Un compte entreprise avec les informations suivantes : 
-  * **Email :** entreprise@test.com
+  * **Email :** company@test.com
   * **Password :** password
 
 Si vous desirez vous créer votre propre compte, cliquez sur le lien "Register" et suivez les indications. 
