@@ -1,6 +1,7 @@
 # Documentation des endpoints de l'API
 Cette page donne une description supplémentaire des principaux endpoints de l'API. La documentation de tous les autres endpoints de l'API se trouve dans le dossier ``Fid-Arc/public/docs``. Plus d'informations [ici](Génération-automatique-de-la-documentation).
 
+Dans chacunes des requetes faites à l'API, il ne faut pas oublier de préciser le champs ``Accept : application/json`` dans l'en-tête de la requete afin de bien avoir un résultat au format ``JSON``.
 ## Token d'accès
 Obtention du token d'accès au format json
 * **URL :** https://fidarc.srvz-webapp.he-arc.ch/oauth/token
