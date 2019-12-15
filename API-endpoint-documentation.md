@@ -112,9 +112,9 @@ Obtention des informations d'un utilisateur ou d'une entreprise.
   "name": "John",
   "lastname": "Rambo",
   "email": "john@rambo.com",
-  "email_verified_at" : 2019-12-12 11:29:29
-  "created_at" : 2019-12-12 11:29:29,
-  "updated_at" : 2019-12-12 11:29:29,
+  "email_verified_at" : "2019-12-12 11:29:29"
+  "created_at" : "2019-12-12 11:29:29",
+  "updated_at" : "2019-12-12 11:29:29",
   "roles_names": [
      "client"
   ],
@@ -201,4 +201,49 @@ Permet de créer une carte de fidélité entre une entreprise et un client. Si l
 
 * **Response params :**
    * status=[string] : message d'information ou d'erreur sur la requete
-   * number_of_points=[integer] | optional : nombre de point de fidelité actuel de l'utilisateur.
+   * number_of_points=[integer] : nombre de point de fidelité actuel de l'utilisateur. ``-1`` indique qu'il y a eu une erreur avec la requete. 
+
+## Reception du cadeau par l'utilisateur
+Permet à une entreprise autentifié d'indiquer qu'un utilisateur à bien reçu le cadeau qu'il lui était dû après avoir le nombre de point maximum. Renvoie une erreur si la relation entre une entreprise et un client n'existe, si l'utilisateur autentifié est bien une entreprise ou si les paramàtres de la requete ne sont pas corrects.
+
+* **URL :** https://fidarc.srvz-webapp.he-arc.ch/api/userGotHisReward
+* **Method :** ``POST``
+* **URL params :**  Aucun
+* **Data params :**
+   * token=[string] : token d'autentification
+   * scanned_user_id=[integer] : id de l'utilisateur scanné.
+* **Success response :**
+   * Code : 202
+   * Information : L'entreprise a débloqué le flag qui bloquait l'incrémentation de point de fidelités suplémentaires. 
+   * Content : 
+```json
+{
+  "status":"User got his reward."
+}
+```
+
+* **Error response:**
+   * Code : 401
+   * Information :  La relation entre l'entreprise et le client n'existe pas.
+   * Content : 
+```json
+{
+   "status":"the relation between the user and the company doesn't exist."
+} 
+```
+   * Code : 401
+   * Information :  L'utilisateur autentifié n'est pas une entreprise.
+   * Content : 
+```json
+{
+   "status":"The user must to be a company."
+} 
+```
+   * Code : 401
+   * Information :  Les paramètres de la requete sont incorects
+   * Content : 
+```json
+{
+   "status":"Please send the correct parameter."
+} 
+```
