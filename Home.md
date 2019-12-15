@@ -2,6 +2,11 @@
 - [Maquettes](maquettes)
 - [Guide utilisateur](user-guide)
 - [Documentation endpoints API](API-endpoint-documentation)
+- [Génération automatique documentation](Génération-automatique-de-la-documentation)
 
 ***
+** La documentation du projet se trouve sous :**
+  * **FidArc/public/docs** : pour la documentation des routes et des endpoints
+  * **FidArc/generated_docs/build** : pour la documentation des classes, modèles, controllers, etc
 
+Plus d'information sur [ici](Génération-automatique-de-la-documentation).
