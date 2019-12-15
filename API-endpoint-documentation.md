@@ -1,5 +1,5 @@
 # Documentation des endpoints de l'API
-Cette page donne une description supplémentaire des principaux endpoints de l'API. La documentation de tous les autres endpoints de l'API se trouve dans le dossier ``Fid-Arc/public/docs``
+Cette page donne une description supplémentaire des principaux endpoints de l'API. La documentation de tous les autres endpoints de l'API se trouve dans le dossier ``Fid-Arc/public/docs``. Plus d'informations [ici](Génération-automatique-de-la-documentation).
 
 ## Token d'accès
 Obtention du token d'accès au format json
