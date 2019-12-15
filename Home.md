@@ -5,7 +5,7 @@
 - [Génération automatique documentation](Génération-automatique-de-la-documentation)
 
 ***
-** La documentation du projet se trouve sous :**
+**La documentation du projet se trouve sous :**
   * **FidArc/public/docs** : pour la documentation des routes et des endpoints
   * **FidArc/generated_docs/build** : pour la documentation des classes, modèles, controllers, etc
 
