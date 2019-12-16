@@ -20,9 +20,11 @@ Au niveau du menu, en haut à droite sous le nom de la personne connectée, vous
 
 ## Page "Home"
 
-C'est la page d'accueil de notre site. On peut y retrouver le texte de bienvenue en premier lieu.
+C'est la page d'accueil de notre site, celle qui présente notre concept et met en avant certaines informations.
 
-Cette page possède ensuite une map qui recense l'ensemble des entreprises partenaires. On peut donc se balader sur la map afin de trouver un restaurant, ou autre prestataire qui accepte les cartes fidelités FidArc.
+Cette page affiche donc notre slogan et un petit texte décrivant le "but" de l'application.
+
+Il y a également une map qui recense l'ensemble des entreprises partenaires. On peut donc se balader sur la map afin de trouver un restaurant, ou autre prestataire qui accepte les cartes fidelités FidArc.
 
 En dessous, vous trouverez une liste des trois dernières entreprises à avoir rejoint le site FidArc.
 
