@@ -12,5 +12,5 @@
 Plus d'information sur [ici](Génération-automatique-de-la-documentation).
 
 ***
-**Les test unitaires peuvent être lancé via la commande ``vendor/bin/phpunit``**
-  * Les tests unitaires se trouvent dans ``tests``
+**Les test unitaires/features peuvent être lancés via la commande ``vendor/bin/phpunit``**
+  * Les tests unitaires/features se trouvent dans ``tests``
