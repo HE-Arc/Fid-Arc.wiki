@@ -9,7 +9,7 @@
   * **FidArc/public/docs** : pour la documentation des routes et des endpoints
   * **FidArc/generated_docs/build** : pour la documentation des classes, modèles, controllers, etc
 
-Plus d'information sur [ici](Génération-automatique-de-la-documentation).
+Plus d'information [ici](Génération-automatique-de-la-documentation).
 
 ***
 **Les test unitaires/features peuvent être lancés via la commande ``vendor/bin/phpunit``**
