@@ -14,3 +14,6 @@ Plus d'information sur [ici](Génération-automatique-de-la-documentation).
 ***
 **Les test unitaires/features peuvent être lancés via la commande ``vendor/bin/phpunit``**
   * Les tests unitaires/features se trouvent dans ``tests``
+
+***
+**Vous pouvez consulter les mails envoyés via un compte "company" à l'adresse suivante** : [https://webmail.srvz-webapp.he-arc.ch/](https://webmail.srvz-webapp.he-arc.ch/)
